@@ -1,4 +1,6 @@
 # FaustBot Plugin Market
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fliwusen%2FFaustBotPluginMarket.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fliwusen%2FFaustBotPluginMarket?ref=badge_shield)
+
 
 FaustBot 插件市场仓库。托管插件索引、插件包与GitHub Pages页面。
 
@@ -37,3 +39,7 @@ FaustBot 插件市场仓库。托管插件索引、插件包与GitHub Pages页�
 }
 ```
 
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fliwusen%2FFaustBotPluginMarket.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Fliwusen%2FFaustBotPluginMarket?ref=badge_large)
